@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [1.0.17](https://github.com/bauer-group/IP-Shlink-MCPServer/compare/v1.0.16...v1.0.17) (2026-12-12)
+
+### 🔧 Maintenance
+
+* **deps:** update base image python-alpine [skip ci] ([fabc1c1](https://github.com/bauer-group/IP-Shlink-MCPServer/commit/fabc1c18d88c5dceb55b85ffd228bedef24f022c))
+* update Dockerfile version to 1.0.16 ([22d1d6e](https://github.com/bauer-group/IP-Shlink-MCPServer/commit/22d1d6e5169cdf9f09d96abfd7dc08e466666a87))
+
 ## [1.0.16](https://github.com/bauer-group/IP-Shlink-MCPServer/compare/v1.0.15...v1.0.16) (2026-12-09)
 
 ### 🔧 Maintenance
